@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=6e58a8d2-5f1b-42ab-85f7-3fb39fa35cc4
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5efe5">
+  <meta name="description" content="Join Telila & Terefe and their families for their wedding ring ceremony on January 24, 2027.">
+  <meta property="og:title" content="Telila & Terefe | Wedding Ring Ceremony">
+  <meta property="og:description" content="A joyful family celebration for Telila & Terefe on January 24, 2027, at their home in Tafo, Addis Ababa.">
+  <meta property="og:image" content="https://shewannjems-lgtm.github.io/telila-terefe/c1.JPG">
+  <meta property="og:image:alt" content="Telila and Terefe together">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://shewannjems-lgtm.github.io/telila-terefe/c1.JPG">
+  <title>Telila & Terefe — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ivory:#f5efe5;--paper:#fffaf2;--ink:#30291f;--muted:#796c5c;
+      --gold:#b18b55;--gold-dark:#84633a;--line:rgba(151,119,75,.28);
+      --shadow:0 22px 70px rgba(64,45,22,.12);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{background:var(--ivory);color:var(--ink);font-family:"Montserrat",sans-serif;overflow-x:hidden}
+    body.amharic{font-family:"Abyssinica SIL",serif;letter-spacing:.15px}
+    button,input,select,textarea{font:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    a{color:inherit}
+    .grain{position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
+    .topbar{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(18px,5vw,64px);background:rgba(250,246,239,.84);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .monogram{font-family:"Great Vibes",cursive;font-size:32px;color:var(--gold-dark);text-decoration:none}
+    .top-actions{display:flex;align-items:center;gap:10px}
+    .icon-btn{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:9px 14px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;cursor:pointer}
+    .icon-btn:hover{background:#eee3d3}
+    .hero{min-height:100svh;position:relative;display:grid;place-items:center;padding:110px 22px 70px;isolation:isolate;overflow:hidden;background:#e7ddce}
+    .hero-photo{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(31,24,17,.12),rgba(31,24,17,.42)),url("front.jpg") center 42%/cover no-repeat;filter:saturate(.78)}
+    .hero::after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,250,242,.65);pointer-events:none;z-index:-1}
+    .hero-card{width:min(760px,100%);text-align:center;color:#fffaf2;padding:clamp(30px,7vw,74px) 20px;text-shadow:0 2px 22px rgba(0,0,0,.28)}
+    .eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;font-weight:500}
+    .hero-monogram{font-family:"Great Vibes",cursive;font-size:clamp(48px,8vw,76px);color:#f5dfb8;margin:15px 0 4px}
+    .hero h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(54px,10vw,105px);line-height:.98;letter-spacing:-2px}
+    .amp{font-family:"Great Vibes",cursive;color:#e6c99b;font-size:.78em}
+    .hero-sub{font-family:"Cormorant Garamond",serif;font-size:clamp(21px,3vw,29px);font-style:italic;margin:18px 0 25px}
+    .hero-rule{width:90px;height:1px;background:#e6c99b;margin:22px auto}
+    .hero-date{font-size:12px;letter-spacing:3px;line-height:2}
+    .hero-place{font-size:11px;letter-spacing:2px;margin-top:7px}
+    .primary-btn,.outline-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--gold);background:var(--gold);color:white;text-decoration:none;padding:15px 25px;border-radius:2px;font-size:10px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:.25s}
+    .primary-btn:hover{background:var(--gold-dark);border-color:var(--gold-dark);transform:translateY(-2px)}
+    .hero .primary-btn{margin-top:30px;background:rgba(255,250,242,.12);border-color:rgba(255,250,242,.8);backdrop-filter:blur(8px)}
+    .hero .primary-btn:hover{background:#fffaf2;color:var(--ink)}
+    /* Guests first see a personal, photo-led cover. Details unlock only after entry. */
+    body.invitation-locked .topbar,body.invitation-locked .content-section,body.invitation-locked .closing,body.invitation-locked footer,body.invitation-locked .music-toggle{display:none!important}
+    body.invitation-open .topbar,body.invitation-open .music-toggle{display:flex}
+    .guest-greeting{font:italic clamp(20px,3vw,27px) "Cormorant Garamond",serif;color:#f5dfb8;margin:12px 0 0;min-height:1.3em}
+    .privacy-note{font-size:10px;line-height:1.6;letter-spacing:.6px;color:rgba(255,250,242,.86);margin-top:14px}
+    .link-maker{display:none;position:fixed;z-index:60;inset:auto 16px 16px;max-width:420px;margin:auto;background:#fffaf2;color:#30291f;border:1px solid var(--gold);padding:18px;box-shadow:var(--shadow)}
+    .link-maker.show{display:block}.link-maker a[hidden]{display:none!important}.link-maker h3{font:26px "Cormorant Garamond",serif;margin-bottom:8px}.link-maker input{width:100%;padding:12px;border:1px solid var(--line);margin:8px 0 12px}.link-maker a{display:block;overflow-wrap:anywhere;color:var(--gold-dark);font-size:12px;margin-top:10px}
+    .link-maker button{border:0;background:var(--gold-dark);color:white;padding:11px 16px;margin:3px 3px 3px 0;cursor:pointer}
+    .link-maker button:disabled{opacity:.45;cursor:not-allowed}
+    .scroll-cue{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);color:white;font-size:9px;letter-spacing:3px;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+    .scroll-cue:after{content:"";height:35px;width:1px;background:rgba(255,255,255,.7)}
+    section.content-section{padding:105px 22px;position:relative}
+    .section-inner{width:min(1080px,100%);margin:auto}
+    .section-kicker{text-align:center;color:var(--gold-dark);font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+    .section-title{text-align:center;font:400 clamp(42px,6vw,66px)/1.05 "Cormorant Garamond",serif;margin-bottom:18px}
+    .section-title em{font-family:"Great Vibes",cursive;color:var(--gold-dark);font-style:normal}
+    .section-intro{max-width:660px;margin:0 auto 45px;text-align:center;color:var(--muted);font:italic 21px/1.6 "Cormorant Garamond",serif}
+    .ornament{display:flex;align-items:center;gap:13px;justify-content:center;color:var(--gold);margin:22px auto}
+    .ornament:before,.ornament:after{content:"";width:55px;height:1px;background:var(--line)}
+    .welcome{background:var(--paper)}
+    .welcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .photo-frame{position:relative;padding:12px;border:1px solid var(--line);background:#fff}
+    .photo-frame img{width:100%;height:540px;object-fit:cover;display:block;background:#e9dfd0}
+    .photo-frame:after{content:"";position:absolute;inset:5px;border:1px solid rgba(177,139,85,.35);pointer-events:none}
+    .welcome-copy .section-kicker,.welcome-copy .section-title{text-align:left}
+    .welcome-copy p{color:var(--muted);font:20px/1.8 "Cormorant Garamond",serif}
+    .signature{font:42px "Great Vibes",cursive;color:var(--gold-dark);margin-top:24px}
+    .couple{background:var(--ivory)}
+    .couple-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:42px}
+    .person-card{background:var(--paper);padding:15px 15px 28px;text-align:center;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .person-card img{width:100%;height:400px;object-fit:cover;background:#e8dfd1}
+    .person-card h3{font:42px "Great Vibes",cursive;color:var(--gold-dark);margin:22px 0 8px}
+    .person-card p{font:italic 18px/1.6 "Cormorant Garamond",serif;color:var(--muted);max-width:360px;margin:auto}
+    .story{background:#e9dfd1}
+    .story-panel{max-width:760px;margin:42px auto 0;text-align:center;background:rgba(255,250,242,.72);padding:clamp(28px,6vw,60px);border:1px solid var(--line)}
+    .story-panel p{font:italic 23px/1.8 "Cormorant Garamond",serif;color:#635544}
+    .story-panel .signature{margin-top:22px}
+    .countdown{background:#42372b;color:#fffaf2;text-align:center}
+    .countdown .section-kicker{color:#e6c99b}
+    .countdown .section-title{color:#fffaf2}
+    .countdown .section-intro{color:#e2d5c4}
+    .timer{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:650px;margin:35px auto 0}
+    .time-unit{padding:22px 8px;border:1px solid rgba(230,201,155,.4);background:rgba(255,255,255,.04)}
+    .time-unit strong{display:block;font:clamp(36px,6vw,58px) "Cormorant Garamond",serif;color:#f0d7ae}
+    .time-unit span{display:block;font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-top:6px;color:#e1d4c3}
+    .count-note{font-size:11px;letter-spacing:1px;margin-top:24px;color:#e1d4c3}
+    .gallery{background:var(--paper)}
+    .gallery-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:230px 230px;gap:13px;margin-top:40px}
+    .gallery-grid img{width:100%;height:100%;object-fit:cover;background:#e8dfd1}
+    .gallery-grid img:first-child{grid-row:span 2}
+    .event{background:var(--ivory)}
+    .event-card{max-width:850px;margin:40px auto 0;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow)}
+    .event-info{padding:clamp(28px,5vw,50px);text-align:center}
+    .event-info h3{font:36px "Cormorant Garamond",serif;margin-bottom:20px}
+    .event-info p{font:18px/1.8 "Cormorant Garamond",serif;color:var(--muted)}
+    .event-info .primary-btn{margin-top:25px}
+    .map-panel{min-height:330px;background:linear-gradient(135deg,#d6c8b4,#eee5d7);display:grid;place-items:center;padding:25px;text-align:center}
+    .map-panel .pin{font-size:36px;color:var(--gold-dark)}
+    .map-panel p{font:italic 22px "Cormorant Garamond",serif;color:#514535;margin:12px 0}
+    .closing{padding:100px 22px;text-align:center;background:#42372b;color:#fffaf2}
+    .closing h2{font:clamp(48px,8vw,82px) "Great Vibes",cursive;color:#efd5aa;margin:18px 0}
+    .closing p{font:italic 21px "Cormorant Garamond",serif;color:#e1d4c3}
+    footer{background:#2e261e;color:#c9bba8;padding:24px;text-align:center;font-size:10px;letter-spacing:1.5px}
+    footer a{color:#e6c99b;text-decoration:none}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+    .reveal.visible{opacity:1;transform:none}
+    .music-toggle{position:fixed;bottom:20px;right:18px;z-index:25;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,250,242,.94);color:var(--gold-dark);cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.12)}
+    .toast{position:fixed;left:50%;bottom:78px;transform:translate(-50%,15px);background:#42372b;color:white;padding:12px 18px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    body.amharic .eyebrow,body.amharic .section-kicker,body.amharic .icon-btn,body.amharic .primary-btn,body.amharic .outline-btn,body.amharic .hero-date,body.amharic .hero-place,body.amharic .time-unit span,body.amharic .field label{letter-spacing:0}
+    @media(max-width:760px){
+      .topbar{padding:11px 16px}.hero{min-height:92svh}.hero::after{inset:10px}
+      .welcome-grid,.couple-grid,.event-card{grid-template-columns:1fr}
+      .welcome-grid{gap:30px}.photo-frame img{height:390px}.person-card img{height:360px}
+      .welcome-copy .section-kicker,.welcome-copy .section-title{text-align:center}
+      .welcome-copy p{text-align:center}
+      .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 170px}
+      .gallery-grid img:first-child{grid-row:auto;grid-column:span 2}
+      .timer{gap:7px}.time-unit{padding:16px 4px}
+      section.content-section{padding:78px 18px}
+    }
+    @media(max-width:390px){.hero h1{font-size:52px}.hero-date{letter-spacing:1.5px}.timer{grid-template-columns:repeat(2,1fr)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none;opacity:1;transform:none}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body class="invitation-locked">
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="monogram" href="#top" aria-label="Telila and Terefe home">T <span style="font-size:20px">&</span> T</a>
+    <div class="top-actions">
+      <button class="icon-btn" id="languageBtn" type="button" onclick="toggleLanguage()">EN / አማ</button>
+      <a class="icon-btn" href="#details" data-en="Wedding details" data-am="የሰርጉ ዝርዝር">Wedding details</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Wedding invitation cover">
+      <div class="hero-photo"></div>
+      <div class="hero-card">
+        <div class="eyebrow" data-en="Together with their families" data-am="ከቤተሰቦቻቸው ጋር">Together with their families</div>
+        <div class="hero-monogram">T & T</div>
+        <div class="guest-greeting" id="guestGreeting" aria-live="polite"></div>
+        <h1>Telila <span class="amp">&</span> Terefe</h1>
+        <div class="hero-sub" data-en="Invite you to celebrate their wedding ring ceremony" data-am="የቀለበት ሥነ ሥርዓታቸውን ከእነሱ ጋር እንዲያከብሩ በክብር ይጋብዛሉ">Invite you to celebrate their wedding ring ceremony</div>
+        <div class="hero-rule"></div>
+        <div class="hero-date" data-en="SUNDAY · JANUARY 24 · 2027 · 3:00 PM" data-am="እሁድ · ጥር 16 · 2019 · 7:00 ሰዓት">SUNDAY · JANUARY 24 · 2027 · 7:00 PM local <time datetime=""></time></div>
+        <div class="hero-place" data-en="ABA KIRKOS ALEF · TAFO · ADDIS ABABA" data-am="ጣፎ · አዲስ አበባ">TAFO · </div>
+        <button class="primary-btn" id="enterInvitation" type="button" data-en="Open your invitation ↓" data-am="የግብዣዎን መጥሪያ ይክፈቱ ↓">Open your invitation ↓</button>
+        <div class="privacy-note" data-en="A personal wedding invitation from Telila & Terefe. No sign-in or personal information is requested." data-am="ከተሊላና ተረፌ የተላከ የግል የሰርግ ግብዣ ነው። መግቢያ ወይም የግል መረጃ አይጠየቅም።">A personal wedding invitation from Telila & Terefe. No sign-in or personal information is requested.</div>
+      </div>
+      <div class="scroll-cue" data-en="Scroll to explore" data-am="ለማየት ወደ ታች ይሸብልሉ">Scroll to explore</div>
+    </section>
+
+    <section class="content-section welcome" id="welcome">
+      <div class="section-inner welcome-grid">
+        <div class="photo-frame reveal"><img src="c1.JPG" alt="Telila and Terefe together" onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85'"></div>
+        <div class="welcome-copy reveal">
+          <div class="section-kicker" data-en="A beautiful beginning" data-am="ውብ ጅማሬ">A beautiful beginning</div>
+          <h2 class="section-title" data-en="A day made for <em>love</em>" data-am="ለፍቅር የተዘጋጀ <em>ቀን</em>">A day made for <em>love</em></h2>
+          <div class="ornament">✧</div>
+          <p data-en="Dear family and friends, we warmly invite you to join us at our home for this special family celebration. Your presence, blessings and good wishes will make Telila and Terefe’s wedding ring ceremony truly memorable." data-am="ውድ ቤተሰቦቻችንና ወዳጆቻችን፣ በዚህ ልዩ የቤተሰብ ደስታ ላይ በመኖሪያ ቤታችን ከእኛ ጋር እንድትሆኑ በሞቀ ፍቅር እንጋብዛችኋለን። መገኘታችሁ፣ በረከታችሁና መልካም ምኞታችሁ የተሊላና የተረፌን የቀለበት ሥነ ሥርዓት የማይረሳ ያደርገዋል።">Dear family and friends, we warmly invite you to join us at our home for this special family celebration. Your presence, blessings and good wishes will make Telila and Terefe’s wedding ring ceremony truly memorable.</p>
+          <div class="signature">Telila & Terefe</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section couple" id="couple">
+      <div class="section-inner">
+        <div class="section-kicker" data-en="The two hearts" data-am="ሁለቱ ልቦች">The two hearts</div>
+        <h2 class="section-title" data-en="Meet the <em>couple</em>" data-am="<em>ሙሽሮቹን</em> ይወቁ">Meet the <em>couple</em></h2>
+        <p class="section-intro" data-en="Two journeys, one beautiful destination." data-am="ሁለት ጉዞዎች፣ አንድ ውብ መዳረሻ።">Two journeys, one beautiful destination.</p>
+        <div class="couple-grid">
+          <article class="person-card reveal">
+            <img src="fatman.jpg" alt="Telila portrait" onerror="this.src='https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85'">
+            <h3>Telila</h3>
+            <p data-en="A new chapter begins, surrounded by love, family and the promise of forever." data-am="በፍቅር፣ በቤተሰብ እና በዘላለማዊ ተስፋ የተከበበ አዲስ ምዕራፍ ይጀምራል።">A new chapter begins, surrounded by love, family and the promise of forever.</p>
+          </article>
+          <article class="person-card reveal">
+            <img src="tina.jpg" alt="Terefe portrait" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85'">
+            <h3>Terefe</h3>
+            <p data-en="A new chapter begins, surrounded by love, family and the promise of forever." data-am="በፍቅር፣ በቤተሰብ እና በዘላለማዊ ተስፋ የተከበበ አዲስ ምዕራፍ ይጀምራል።">A new chapter begins, surrounded by love, family and the promise of forever.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section story" id="story">
+      <div class="section-inner">
+        <div class="section-kicker" data-en="Their journey" data-am="የፍቅር ጉዟቸው">Their journey</div>
+        <h2 class="section-title" data-en="A story of <em>two hearts</em>" data-am="የሁለት <em>ልቦች ታሪክ</em>">A story of <em>two hearts</em></h2>
+        <div class="story-panel reveal">
+          <p data-en="What began as a meeting grew into a promise: to walk through life side by side, to share the laughter, meet every challenge together, and keep choosing one another. Today, with family and friends beside them, Telila and Terefe celebrate the beginning of forever." data-am="በመተዋወቅ የጀመረው ጉዞ ወደ ቃል ኪዳን አደገ፤ በሕይወት ጉዞ እጅ ለእጅ መሄድ፣ ደስታን መጋራት፣ ፈተናዎችን በጋራ ማለፍ እና እርስ በርስ መምረጥ። ዛሬ ከቤተሰብና ከወዳጆቻቸው ጋር የዘላለም ጉዟቸውን ያከብራሉ።">What began as a meeting grew into a promise: to walk through life side by side, to share the laughter, meet every challenge together, and keep choosing one another. Today, with family and friends beside them, Telila and Terefe celebrate the beginning of forever.</p>
+          <div class="signature">Forever starts here</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section countdown" id="countdown">
+      <div class="section-inner">
+        <div class="section-kicker" data-en="Save the date" data-am="ቀኑን ይያዙ">Save the date</div>
+        <h2 class="section-title" data-en="Until we say <em>“I do”</em>" data-am="<em>“እሺ”</em> እስክንል ድረስ">Until we say <em>“I do”</em></h2>
+        <p class="section-intro" data-en="Sunday, January 24, 2027 · 3:00 PM" data-am="እሁድ፣ ጥር 16 ቀን 2019 · ከቀኑ 7:00 ሰዓት">Sunday, January 24, 2027 · 3:00 PM</p>
+        <div class="timer" aria-live="polite">
+          <div class="time-unit"><strong id="days">000</strong><span data-en="Days" data-am="ቀናት">Days</span></div>
+          <div class="time-unit"><strong id="hours">00</strong><span data-en="Hours" data-am="ሰዓታት">Hours</span></div>
+          <div class="time-unit"><strong id="minutes">00</strong><span data-en="Minutes" data-am="ደቂቃዎች">Minutes</span></div>
+          <div class="time-unit"><strong id="seconds">00</strong><span data-en="Seconds" data-am="ሰከንዶች">Seconds</span></div>
+        </div>
+        <p class="count-note" id="countMessage">A day to remember. A love to celebrate.</p>
+      </div>
+    </section>
+
+    <section class="content-section gallery" id="gallery">
+      <div class="section-inner">
+        <div class="section-kicker" data-en="A glimpse of forever" data-am="የዘላለም ትዝታ">A glimpse of forever</div>
+        <h2 class="section-title" data-en="Moments of <em>love</em>" data-am="የፍቅር <em>ትዝታዎች</em>">Moments of <em>love</em></h2>
+        <p class="section-intro" data-en="A few beautiful frames for a lifetime of memories." data-am="ለዘላለም ትዝታ ጥቂት ውብ ምስሎች።">A few beautiful frames for a lifetime of memories.</p>
+        <div class="gallery-grid reveal">
+          <img src="g1.jpg" alt="Wedding memory one" onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85'">
+          <img src="g2.jpg" alt="Wedding memory two" onerror="this.src='https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85'">
+          <img src="g4.jpg" alt="Wedding memory three" onerror="this.src='https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85'">
+          <img src="g5.jpg" alt="Wedding memory four" onerror="this.src='https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85'">
+          <img src="g3.jpg" alt="Wedding memory five" onerror="this.src='https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85'">
+          <img src="g7.JPG" alt="Wedding memory six" onerror="this.src='https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85'">
+          <img src="g6.JPG" alt="Wedding memory seven" onerror="this.src='https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85'">
+          <img src="g8.JPG" alt="Wedding memory eight" onerror="this.src='https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85'">
+          
+          
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section event" id="details">
+      <div class="section-inner">
+        <div class="section-kicker" data-en="Please join us" data-am="ከእኛ ጋር ይሁኑ">Please join us</div>
+        <h2 class="section-title" data-en="The wedding <em>details</em>" data-am="የሰርጉ <em>ዝርዝር</em>">The wedding <em>details</em></h2>
+        <p class="section-intro" data-en="All family members are warmly welcome to celebrate with us." data-am="ሁሉንም የቤተሰብ አባላት ከእኛ ጋር በደስታ እንዲያከብሩ በሞቀ ልብ እንጋብዛለን።">All family members are warmly welcome to celebrate with us.</p>
+        <div class="event-card reveal">
+          <div class="event-info">
+            <h3 data-en="Wedding Ring Ceremony" data-am="የቀለበት ሥነ ሥርዓት">Wedding Ring Ceremony</h3>
+            <p><span data-en="Sunday, January 24, 2027 · 7:00 PM" data-am="እሁድ፣ ጥር 16 ቀን 2019 · ከቀኑ 7:00 ሰዓት">Sunday, January 24, 2027 · 7:00 PM</span><br>
+            <strong data-en="7:00 PM" data-am="ከቀኑ 7:00 ሰዓት">7:00 local <time datetime=""></time></strong><br>
+            <span data-en="At our home: Aba Kirkos Alef, blo be 16 megbiya, Tafo" data-am="በመኖሪያ ቤታችን፣ አባ ቂርቆስ አለፍ፣ ብሎክ ቢ፣ 16 መግቢያ፣ ጣፎ">At our home: Aba Kirkos Alef, blo be 16 megbiya, Tafo</span><br>
+            <span data-en="</span></p>
+            <a class="primary-btn" href="https://maps.app.goo.gl/fsqpKENvVSxLkoav6" target="_blank" rel="noopener" data-en="Open Google Maps ↗" data-am="ጎግል ካርታን ይክፈቱ ↗">Open Google Maps ↗</a>
+          </div>
+          <div class="map-panel">
+            <div><div class="pin">⌖</div><p data-en="We can't wait to welcome you." data-am="እንኳን በደህና መጡ ለማለት በጉጉት እንጠብቃለን።">We can't wait to welcome you.</p><span style="font-size:10px;letter-spacing:2px;color:#7b6a55">ABA KIRKOS ALEF · TAFO · ADDIS ABABA</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="closing">
+      <div class="eyebrow" data-en="With love and gratitude" data-am="በፍቅርና በምስጋና">With love and gratitude</div>
+      <h2>Telila & Terefe</h2>
+      <p data-en="We look forward to welcoming all our family and friends. Your presence is our greatest joy." data-am="ቤተሰቦቻችንንና ወዳጆቻችንን በደስታ ለመቀበል በጉጉት እንጠብቃለን። መገኘታችሁ ታላቅ ደስታችን ነው።">We look forward to welcoming all our family and friends. Your presence is our greatest joy.</p>
+      <div class="ornament">✧</div>
+      <div class="eyebrow">JANUARY 24 · 2027</div>
+    </section>
+  </main>
+
+  <aside class="link-maker" id="linkMaker" aria-label="Personalized invitation link maker">
+    <h3>Create a guest invitation link</h3>
+    <p style="font-size:12px;color:#796c5c">Enter a guest's name to create their personal invitation URL.</p>
+    <input id="guestLinkName" type="text" maxlength="80" placeholder="Guest full name" autocomplete="off">
+    <button type="button" id="makeGuestLink">Create personal link</button>
+    <button type="button" id="copyGuestLink" disabled>Copy link</button>
+    <button type="button" id="whatsAppGuestLink" disabled>Share on WhatsApp</button>
+    <a id="guestLinkOutput" href="#" hidden></a>
+  </aside>
+  <audio id="music" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play or pause wedding music" title="Play / pause music">♫</button>
+  <div class="toast" id="toast" role="status"></div>
+  <footer>
+    <span data-en="Made with love for Telila & Terefe" data-am="ለተሊላ እና ተረፌ በፍቅር የተዘጋጀ">Made with love for Telila & Terefe</span>
+    <span> · </span><a href="https://t.me/seeone" target="_blank" rel="noopener">Website by Shewan Aschalew</a>
+  </footer>
+
+  <script>
+    const weddingDate = new Date(2027, 0, 24, 15, 0, 0); // 3:00 PM
+    let isAmharic = false;
+    const $ = (id) => document.getElementById(id);
+
+    // Personalization is encoded in the invitation URL (?guest=Full%20Name).
+    // The name is displayed in this browser only; it is not submitted or tracked.
+    const invitationParams = new URLSearchParams(window.location.search);
+    const guestName = (invitationParams.get("guest") || "").replace(/[<>]/g, "").trim().slice(0,80);
+    if (guestName) {
+      $("guestGreeting").textContent = `Dear ${guestName},`;
+    } else {
+      $("guestGreeting").textContent = "A special invitation for you";
+    }
+
+    $("enterInvitation").addEventListener("click", async () => {
+      document.body.classList.remove("invitation-locked");
+      document.body.classList.add("invitation-open");
+      document.querySelector("#welcome").scrollIntoView({behavior:"smooth",block:"start"});
+      await playWeddingMusic();
+    });
+
+    // Open the link-maker by visiting your site with ?create=1.
+    if (invitationParams.get("create") === "1") $("linkMaker").classList.add("show");
+    let latestGuestUrl = "";
+
+    $("makeGuestLink").addEventListener("click", () => {
+      const name = $("guestLinkName").value.trim().replace(/[<>]/g, "").slice(0, 80);
+      if (!name) { $("guestLinkName").focus(); showToast("Please enter the guest's name."); return; }
+      const url = new URL(window.location.href);
+      url.search = "";
+      url.hash = "";
+      url.searchParams.set("guest", name);
+      latestGuestUrl = url.href;
+      const output = $("guestLinkOutput");
+      output.href = latestGuestUrl;
+      output.textContent = latestGuestUrl;
+      output.hidden = false;
+      $("copyGuestLink").disabled = false;
+      $("whatsAppGuestLink").disabled = false;
+      showToast("Personal invitation link created.");
+    });
+
+    $("copyGuestLink").addEventListener("click", async () => {
+      if (!latestGuestUrl) return;
+      try {
+        await navigator.clipboard.writeText(latestGuestUrl);
+        showToast("Invitation link copied. Paste it into WhatsApp.");
+      } catch (error) {
+        showToast("Select the link above and copy it.");
+      }
+    });
+
+    $("whatsAppGuestLink").addEventListener("click", () => {
+      if (!latestGuestUrl) return;
+      const name = $("guestLinkName").value.trim();
+      const message = `Dear ${name}, you are warmly invited to celebrate Telila & Terefe's wedding ring ceremony. Open your personal invitation: ${latestGuestUrl}`;
+      window.open("https://wa.me/?text=" + encodeURIComponent(message), "_blank", "noopener");
+    });
+
+    function updateCountdown(){
+      const now = new Date();
+      let diff = weddingDate.getTime() - now.getTime();
+      if(diff <= 0){
+        ["days","hours","minutes","seconds"].forEach(id => $(id).textContent = "00");
+        $("countMessage").textContent = isAmharic ? "ይህ ውብ ቀን የማይረሳ ትዝታ ሆኗል።" : "Today is the day — let the celebration begin!";
+        return;
+      }
+      const days = Math.floor(diff / 86400000); diff %= 86400000;
+      const hours = Math.floor(diff / 3600000); diff %= 3600000;
+      const minutes = Math.floor(diff / 60000); diff %= 60000;
+      const seconds = Math.floor(diff / 1000);
+      $("days").textContent = String(days).padStart(3,"0");
+      $("hours").textContent = String(hours).padStart(2,"0");
+      $("minutes").textContent = String(minutes).padStart(2,"0");
+      $("seconds").textContent = String(seconds).padStart(2,"0");
+    }
+    updateCountdown(); setInterval(updateCountdown,1000);
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){ entry.target.classList.add("visible"); revealObserver.unobserve(entry.target); }
+      });
+    },{threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+    function toggleLanguage(){
+      isAmharic = !isAmharic;
+      document.body.classList.toggle("amharic",isAmharic);
+      document.documentElement.lang = isAmharic ? "am" : "en";
+      document.querySelectorAll("[data-en][data-am]").forEach(el => {
+        const key = isAmharic ? "data-am" : "data-en";
+        el.innerHTML = el.getAttribute(key);
+      });
+      $("languageBtn").textContent = isAmharic ? "አማ / EN" : "EN / አማ";
+      updateCountdown();
+    }
+
+    function showToast(message){
+      const toast = $("toast"); toast.textContent = message; toast.classList.add("show");
+      clearTimeout(showToast.timeout); showToast.timeout = setTimeout(()=>toast.classList.remove("show"),2800);
+    }
+
+    const music = $("music");
+    const musicFiles = ["m.mp3", "m.mp3", "m.mp3.mp3"];
+    let musicFileIndex = 0;
+    let musicReady = false;
+
+    async function playWeddingMusic() {
+      while (musicFileIndex < musicFiles.length) {
+        if (!musicReady) {
+          music.src = musicFiles[musicFileIndex];
+          music.load();
+          musicReady = true;
+        }
+        try {
+          await music.play();
+          $("musicToggle").textContent = "Ⅱ";
+          $("musicToggle").setAttribute("aria-label", "Pause wedding music");
+          return true;
+        } catch (error) {
+          music.pause();
+          musicReady = false;
+          musicFileIndex++;
+        }
+      }
+      showToast(isAmharic ? "m.mp3 ወይም m.mp3 ከ index.html ጋር ያስቀምጡ" : "Music file not found. Put m.mp3 or m.mp3 beside index.html.");
+      return false;
+    }
+
+    $("musicToggle").addEventListener("click", async () => {
+      if (music.paused) await playWeddingMusic();
+      else {
+        music.pause();
+        $("musicToggle").textContent = "♫";
+        $("musicToggle").setAttribute("aria-label", "Play wedding music");
+        showToast(isAmharic ? "ሙዚቃ ቆሟል" : "Music paused");
+      }
+    });
+    music.addEventListener("error", () => { musicReady = false; });
+  </script>
+</body>
+</html>
